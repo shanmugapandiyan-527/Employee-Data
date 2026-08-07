@@ -1,0 +1,11 @@
+Employee_ID,Name,Department,Age,Salary,Experience
+101,Arun,IT,25.0,45000.0,2
+102,Ravi,HR,30.0,50000.0,5
+103,Kumar,IT,28.0,60000.0,4
+104,Priya,Sales,26.0,,3
+105,Divya,HR,32.0,70000.0,6
+106,Kiran,Sales,,55000.0,2
+107,Meena,IT,29.0,65000.0,5
+108,John,HR,27.0,48000.0,3
+109,Sara,Sales,31.0,72000.0,7
+110,Vijay,IT,26.0,53000.0,2
